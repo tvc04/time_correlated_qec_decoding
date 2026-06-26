@@ -1,0 +1,15 @@
+numpy
+json
+stim
+pymatching
+ldpc
+cudaq
+cudaq-qec
+cudaq-qec[tensor-network-decoder]
+beliefmatching
+optuna
+nevergrad
+torch
+os
+sys
+time
